@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1cBjbEHqFVJ1cNyNylEfkcqdDO7a4PxMx
 """
 
-name = input("Enter the student's name: ")
+name = input("Enter the student's name: ") hello 
 print("Name:", name)
 
 num_list = []
